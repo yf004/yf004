@@ -1,22 +1,99 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="554" viewBox="0 0 760 554" role="img" aria-label="Terminal window: kiwi@kittwn. JC student exploring computing, research and cybersecurity. Currently researching inference attacks on a biodiversity citizen science platform and building Eos Initiative." xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjOWU3ZWZlZS0yZTRlLTQ2Y2YtYjlhNy01MzI3NTVjYzlhYTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAGjgpLljul84eX47aHGYWgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5YmI2NDJjYi02MmYyLTQ4OWEtYmQxMS0zMGUzMDM3ZGQ3N2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo14tp2IKxX8VC/nWUFoywCgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggXsBepylAwRrzW36kOlwXg0K70QjAl6I6IOAHWX3Y/S+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJvqISWonNo7e6hTPePpWTcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOsy8x6lvwUWtyKeKETVa5oCJkGVUgtwwM/eRzO9So3HZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQGfZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM5ZTdlZmVlLTJlNGUtNDZjZi1iOWE3LTUzMjc1NWNjOWFhMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk3ZWRmMDUxLTAwYjItNDJmYi04NzI4LTYyNzBmZDQ3NzhmMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBewF6nKUDBGvNbfqQ6XBeDQrvRCMCXojog4AdZfdj9L6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggPOQgfV/V0YLw9jcRwMxn5AfTCnvR2k4Lq5X6GfSdCvmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfGLQKzuK30+tuwgcaRFTjXvPymyScmG/vQp8LKzKJz50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDiEHAvmtQhsojm3oxeI9pq1Bcc3qr4StMIZSJUpxLmHAB465f/wGH1xxocMKXymLM77vROky88sQOq1dawQfaM=</c2pa:manifest></metadata>
-  <defs>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A494E5"/>
-      <stop offset="1" stop-color="#E5A494"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="760"
+   height="554"
+   viewBox="0 0 760 554"
+   role="img"
+   aria-label="Terminal window: kiwi@kittwn. JC student exploring computing, research and cybersecurity. Currently researching inference attacks on a biodiversity citizen science platform and building Eos Initiative."
+   version="1.1"
+   id="svg58"
+   sodipodi:docname="terminal.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <sodipodi:namedview
+     id="namedview58"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:window-width="1920"
+     inkscape:window-height="1171"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g34" />
+  <metadata
+     id="metadata1">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjOWU3ZWZlZS0yZTRlLTQ2Y2YtYjlhNy01MzI3NTVjYzlhYTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAGjgpLljul84eX47aHGYWgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5YmI2NDJjYi02MmYyLTQ4OWEtYmQxMS0zMGUzMDM3ZGQ3N2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo14tp2IKxX8VC/nWUFoywCgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggXsBepylAwRrzW36kOlwXg0K70QjAl6I6IOAHWX3Y/S+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJvqISWonNo7e6hTPePpWTcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOsy8x6lvwUWtyKeKETVa5oCJkGVUgtwwM/eRzO9So3HZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQGfZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM5ZTdlZmVlLTJlNGUtNDZjZi1iOWE3LTUzMjc1NWNjOWFhMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk3ZWRmMDUxLTAwYjItNDJmYi04NzI4LTYyNzBmZDQ3NzhmMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBewF6nKUDBGvNbfqQ6XBeDQrvRCMCXojog4AdZfdj9L6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggPOQgfV/V0YLw9jcRwMxn5AfTCnvR2k4Lq5X6GfSdCvmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfGLQKzuK30+tuwgcaRFTjXvPymyScmG/vQp8LKzKJz50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDiEHAvmtQhsojm3oxeI9pq1Bcc3qr4StMIZSJUpxLmHAB465f/wGH1xxocMKXymLM77vROky88sQOq1dawQfaM=</c2pa:manifest>
+  </metadata>
+  <defs
+     id="defs6">
+    <linearGradient
+       id="accent"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#A494E5"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#E5A494"
+         id="stop2" />
     </linearGradient>
-    <linearGradient id="accentText" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="440" y2="0">
-      <stop offset="0" stop-color="#A494E5"/>
-      <stop offset="1" stop-color="#E5A494"/>
+    <linearGradient
+       id="accentText"
+       gradientUnits="userSpaceOnUse"
+       x1="28"
+       y1="0"
+       x2="440"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#A494E5"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#E5A494"
+         id="stop4" />
     </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2A2435"/>
-      <stop offset="1" stop-color="#242635"/>
+    <linearGradient
+       id="bar"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#2A2435"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#242635"
+         id="stop6" />
     </linearGradient>
-    <clipPath id="win"><rect x="0" y="0" width="760" height="554" rx="14"/></clipPath>
+    <clipPath
+       id="win">
+      <rect
+         x="0"
+         y="0"
+         width="760"
+         height="554"
+         rx="14"
+         id="rect6" />
+    </clipPath>
   </defs>
-
-  <style>
+  <style
+     id="style6">
     text { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, 'Courier New', monospace; font-size: 13px; fill: #FFE3DE; white-space: pre; }
     .b  { font-weight: 700; }
     .pu { fill: #A494E5; }
@@ -35,62 +112,288 @@
     .cursor { fill: #F7D1BA; animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 0%, 55% { fill: #F7D1BA } 56%, 100% { fill: #353844 } }
   </style>
-
   <!-- window -->
-  <g clip-path="url(#win)">
-    <rect width="760" height="554" fill="#353844"/>
-    <rect width="760" height="38" fill="url(#bar)"/>
-    <rect y="38" width="760" height="1" fill="#7B6E96" opacity=".35"/>
+  <g
+     clip-path="url(#win)"
+     id="g9">
+    <rect
+       width="760"
+       height="554"
+       fill="#353844"
+       id="rect7" />
+    <rect
+       width="760"
+       height="38"
+       fill="url(#bar)"
+       id="rect8" />
+    <rect
+       y="38"
+       width="760"
+       height="1"
+       fill="#7B6E96"
+       opacity=".35"
+       id="rect9" />
   </g>
-  <rect x="1.6" y="1.6" width="756.8" height="550.8" rx="13" fill="none" stroke="url(#accent)" stroke-width="3.2"/>
-
-  <circle cx="26" cy="19" r="6" fill="#E5A494"/>
-  <circle cx="46" cy="19" r="6" fill="#EAC07D"/>
-  <circle cx="66" cy="19" r="6" fill="#A494E5"/>
-  <text x="380" y="23" text-anchor="middle" class="mu" style="font-size:12px">kiwi@kittwn: ~</text>
-
+  <rect
+     x="1.6"
+     y="1.6"
+     width="756.8"
+     height="550.8"
+     rx="13"
+     fill="none"
+     stroke="url(#accent)"
+     stroke-width="3.2"
+     id="rect10" />
+  <circle
+     cx="26"
+     cy="19"
+     r="6"
+     fill="#E5A494"
+     id="circle10" />
+  <circle
+     cx="46"
+     cy="19"
+     r="6"
+     fill="#EAC07D"
+     id="circle11" />
+  <circle
+     cx="66"
+     cy="19"
+     r="6"
+     fill="#A494E5"
+     id="circle12" />
+  <text
+     x="380"
+     y="23"
+     text-anchor="middle"
+     class="mu"
+     style="font-size:12px"
+     id="text12">kiwi@kittwn: ~</text>
   <!-- banner -->
-  <text class="row d0 b" x="28" y="68" fill="url(#accentText)" style="fill:url(#accentText)">thanks for visiting my lil corner of the internet!!! :D</text>
-
+  <text
+     class="row d0 b"
+     x="28"
+     y="68"
+     fill="url(#accentText)"
+     style="fill:url(#accentText)"
+     id="text13">thanks for visiting my lil corner of the internet!!! :D</text>
   <!-- neofetch -->
-  <text class="row d1" x="28" y="100"><tspan class="pu b">kiwi@kittwn</tspan><tspan class="mu">:</tspan><tspan class="pe">~</tspan><tspan> $ </tspan><tspan class="gl">neofetch</tspan></text>
-
-  <g class="row d2">
-    <text x="28" y="130" class="b"><tspan class="pu">kiwi</tspan><tspan class="mu">@</tspan><tspan class="pe">kittwn</tspan></text>
-    <text x="28" y="146" class="mu">───────────</text>
-    <text x="28" y="172" class="pu b">who</text>   <text x="92" y="172">JC student, figuring out the future (◕‿◕)</text>
-    <text x="28" y="193" class="pu b">into</text>  <text x="92" y="193">computing · research · cybersecurity</text>
-    <text x="28" y="214" class="pu b">stack</text> <text x="92" y="214">js · html · css · node · python</text>
-    <text x="28" y="235" class="pu b">learn</text> <text x="92" y="235">always deepening my knowledge</text>
-    <rect x="28"  y="252" width="16" height="12" rx="3" fill="#A494E5"/>
-    <rect x="48"  y="252" width="16" height="12" rx="3" fill="#E5A494"/>
-    <rect x="68"  y="252" width="16" height="12" rx="3" fill="#EAC07D"/>
-    <rect x="88"  y="252" width="16" height="12" rx="3" fill="#FBA498"/>
-    <rect x="108" y="252" width="16" height="12" rx="3" fill="#7B6E96"/>
-    <rect x="128" y="252" width="16" height="12" rx="3" fill="#FFE3DE"/>
+  <text
+     class="row d1"
+     x="28"
+     y="100"
+     id="text17"><tspan
+       class="pu b"
+       id="tspan13">kiwi@kittwn</tspan><tspan
+       class="mu"
+       id="tspan14">:</tspan><tspan
+       class="pe"
+       id="tspan15">~</tspan><tspan
+       id="tspan16"> $ </tspan><tspan
+       class="gl"
+       id="tspan17">neofetch</tspan></text>
+  <g
+     class="row d2"
+     id="g34">
+    <text
+       x="28"
+       y="130"
+       class="b"
+       id="text20"><tspan
+         class="pu"
+         id="tspan18">kiwi</tspan><tspan
+         class="mu"
+         id="tspan19">@</tspan><tspan
+         class="pe"
+         id="tspan20">kittwn</tspan></text>
+    <text
+       x="28"
+       y="146"
+       class="mu"
+       id="text21">───────────</text>
+    <text
+       x="28"
+       y="172"
+       class="pu b"
+       id="text22">who</text>
+    <text
+       x="92"
+       y="172"
+       id="text23">JC student, figuring out the future (◕‿◕)</text>
+    <text
+       x="28"
+       y="193"
+       class="pu b"
+       id="text24">into</text>
+    <text
+       x="92"
+       y="193"
+       id="text25">cats · badminton · design &amp; illustration · cybersecurity</text>
+    <rect
+       x="28"
+       y="252"
+       width="16"
+       height="12"
+       rx="3"
+       fill="#A494E5"
+       id="rect29" />
+    <rect
+       x="48"
+       y="252"
+       width="16"
+       height="12"
+       rx="3"
+       fill="#E5A494"
+       id="rect30" />
+    <rect
+       x="68"
+       y="252"
+       width="16"
+       height="12"
+       rx="3"
+       fill="#EAC07D"
+       id="rect31" />
+    <rect
+       x="88"
+       y="252"
+       width="16"
+       height="12"
+       rx="3"
+       fill="#FBA498"
+       id="rect32" />
+    <rect
+       x="108"
+       y="252"
+       width="16"
+       height="12"
+       rx="3"
+       fill="#7B6E96"
+       id="rect33" />
+    <rect
+       x="128"
+       y="252"
+       width="16"
+       height="12"
+       rx="3"
+       fill="#FFE3DE"
+       id="rect34" />
   </g>
-
   <!-- currently -->
-  <text class="row d3" x="28" y="298"><tspan class="pu b">kiwi@kittwn</tspan><tspan class="mu">:</tspan><tspan class="pe">~</tspan><tspan> $ </tspan><tspan class="gl">cat currently.txt</tspan></text>
-  <g class="row d4">
-    <text x="28" y="322" class="go b">[1]</text>
-    <text x="62" y="322">researching <tspan class="pe b">inference attacks</tspan> on a biodiversity citizen science platform</text>
-    <text x="62" y="343" class="hint">↳ ur interested or wanna give ur thoughts? do reach out!</text>
-    <text x="28" y="367" class="go b">[2]</text>
-    <text x="62" y="367">building <tspan class="pe b">Eos Initiative</tspan> — by girls, for girls</text>
-    <text x="62" y="388" class="hint">↳ inspiring girls to explore computing</text>
+  <text
+     class="row d3"
+     x="28"
+     y="298"
+     id="text38"><tspan
+       class="pu b"
+       id="tspan34">kiwi@kittwn</tspan><tspan
+       class="mu"
+       id="tspan35">:</tspan><tspan
+       class="pe"
+       id="tspan36">~</tspan><tspan
+       id="tspan37"> $ </tspan><tspan
+       class="gl"
+       id="tspan38">cat currently.txt</tspan></text>
+  <g
+     class="row d4"
+     id="g44">
+    <text
+       x="28"
+       y="322"
+       class="go b"
+       id="text39">[1]</text>
+    <text
+       x="62"
+       y="322"
+       id="text40">researching <tspan
+   class="pe b"
+   id="tspan39">inference attacks</tspan> on a biodiversity citizen science platform</text>
+    <text
+       x="62"
+       y="343"
+       class="hint"
+       id="text41">↳ ur interested or wanna give ur thoughts? do reach out!</text>
+    <text
+       x="28"
+       y="367"
+       class="go b"
+       id="text42">[2]</text>
+    <text
+       x="62"
+       y="367"
+       id="text43">building <tspan
+   class="pe b"
+   id="tspan42">Eos Initiative</tspan> — by girls, for girls</text>
+    <text
+       x="62"
+       y="388"
+       class="hint"
+       id="text44">↳ inspiring girls to explore computing</text>
   </g>
-
   <!-- connect -->
-  <text class="row d5" x="28" y="424"><tspan class="pu b">kiwi@kittwn</tspan><tspan class="mu">:</tspan><tspan class="pe">~</tspan><tspan> $ </tspan><tspan class="gl">ls ./connect</tspan></text>
-  <g class="row d6">
-    <text x="28" y="448" class="pu b">mail</text> <text x="80" y="448" class="lk">contact@kiwikittwn.space</text>
-    <text x="28" y="469" class="pu b">blog</text> <text x="80" y="469" class="lk">kiwikittwn.space</text>
-    <text x="28" y="490" class="pu b">eos</text>  <text x="80" y="490" class="lk">eos-initiative.com</text>
+  <text
+     class="row d5"
+     x="28"
+     y="424"
+     id="text48"><tspan
+       class="pu b"
+       id="tspan44">kiwi@kittwn</tspan><tspan
+       class="mu"
+       id="tspan45">:</tspan><tspan
+       class="pe"
+       id="tspan46">~</tspan><tspan
+       id="tspan47"> $ </tspan><tspan
+       class="gl"
+       id="tspan48">ls ./connect</tspan></text>
+  <g
+     class="row d6"
+     id="g54">
+    <text
+       x="28"
+       y="448"
+       class="pu b"
+       id="text49">mail</text>
+    <text
+       x="80"
+       y="448"
+       class="lk"
+       id="text50">contact@kiwikittwn.space</text>
+    <text
+       x="28"
+       y="469"
+       class="pu b"
+       id="text51">blog</text>
+    <text
+       x="80"
+       y="469"
+       class="lk"
+       id="text52">kiwikittwn.space</text>
+    <text
+       x="28"
+       y="490"
+       class="pu b"
+       id="text53">eos</text>
+    <text
+       x="80"
+       y="490"
+       class="lk"
+       id="text54">eos-initiative.com</text>
   </g>
-
   <!-- idle prompt -->
-  <g class="row d7">
-    <text x="28" y="526"><tspan class="pu b">kiwi@kittwn</tspan><tspan class="mu">:</tspan><tspan class="pe">~</tspan><tspan> $ </tspan><tspan class="cursor">█</tspan></text>
+  <g
+     class="row d7"
+     id="g58">
+    <text
+       x="28"
+       y="526"
+       id="text58"><tspan
+         class="pu b"
+         id="tspan54">kiwi@kittwn</tspan><tspan
+         class="mu"
+         id="tspan55">:</tspan><tspan
+         class="pe"
+         id="tspan56">~</tspan><tspan
+         id="tspan57"> $ </tspan><tspan
+         class="cursor"
+         id="tspan58">█</tspan></text>
   </g>
 </svg>
